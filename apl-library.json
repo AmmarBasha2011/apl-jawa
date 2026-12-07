@@ -2,7 +2,7 @@
   "name": "jawa",
   "package": "jawa",
   "version": "1.0.0",
-  "title": "مكتبة jawa — مكتبة jawa للغة APL للغة APL",
+  "title": "مكتبة jawa للغة APL",
   "description": "مكتبة jawa للغة APL. كلمات عربية للغة APL تلف حزمة jawa.",
   "entry": "jawa_funcs.py",
   "license": "PSF-2.0",
